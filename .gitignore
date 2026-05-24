@@ -1,0 +1,17 @@
+# VS Code
+.vscode/
+tempCodeRunnerFile.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# OS-specific
+.DS_Store
+Thumbs.db
